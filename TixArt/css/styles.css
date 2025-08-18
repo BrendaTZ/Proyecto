@@ -1,0 +1,327 @@
+/* Google Fonts */
+body {
+    font-family: 'Merriweather', serif;
+    background-color: #3e2f2f;
+    color: #fff8f0;
+    background-image: url('https://rafaelgj.org/brendatzompantzi/TixArt/images/auditorio.jpeg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Títulos y marcas */
+.logo,
+    h1, h2, h3, h4, h5, h6,
+    .navbar-brand {
+        font-family: 'Lobster', cursive;
+        color: #f4a261;
+        text-shadow: 1px 1px 3px #000;
+    }
+
+
+
+header {
+    background-color: rgba(61, 40, 30, 0.9);
+    padding: 15px 0;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.5);
+}
+
+.navbar {
+    background-color: transparent !important;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.8rem;
+    padding-left: 20px;
+}
+
+nav {
+    text-align: right;
+    padding-right: 30px;
+}
+
+.nav-link {
+    color: #ffe8d6 !important;
+    margin: 0 15px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.nav-link:hover {
+    background-color: #e76f51;
+    color: white !important;
+}
+
+.mi-navbar-personalizada {
+    background-color: rgba(61, 40, 30, 0.95);
+    color: #fff8f0;
+    border-bottom: 2px solid #f4a261;
+}
+
+.mi-navbar-personalizada .nav-link,
+.mi-navbar-personalizada .navbar-brand {
+    color: #fff8f0 !important;
+}
+
+.mi-navbar-personalizada .nav-link:hover {
+    color: #f4a261 !important;
+}
+
+/* Estilos de tarjetas de evento o película */
+.movie-card, .evento-card {
+    transition: transform 0.3s ease;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(61, 40, 30, 0.4);
+    background-color: rgba(60, 30, 20, 0.6);
+    color: #fff8f0;
+}
+
+.movie-card:hover, .evento-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(231, 111, 81, 0.6);
+    cursor: pointer;
+}
+
+.movie-card img, .evento-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+    box-shadow: inset 0 0 15px rgba(61, 40, 30, 0.7);
+}
+
+.evento-card img {
+    height: 200px;
+}
+
+.movie-info, .evento-card-body {
+    padding: 15px;
+    background-color: rgba(61, 40, 30, 0.8);
+    color: #ffe8d6;
+}
+.centrar-contenido {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+
+/* Asientos */
+.seat-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background-color: rgba(61, 40, 30, 0.9);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(231, 111, 81, 0.4);
+    max-width: 600px;
+    margin: 0 auto 20px;
+    color: #fff8f0;
+}
+.asientos-container {
+  background-color: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  max-width: 600px;
+  margin: auto;
+}
+
+
+.seats-row {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.seat {
+    width: 35px;
+    height: 35px;
+    margin: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #a26c4a;
+    color: #fff8f0;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 12px;
+    transition: all 0.2s ease;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.3);
+}
+
+.seat:hover {
+    transform: scale(1.1);
+    background-color: #f4a261;
+    color: #3e2f2f;
+}
+
+.seat.selected {
+    background-color: #e76f51;
+    box-shadow: 0 0 8px #f4a261;
+}
+
+.seat.reserved {
+    background-color: #6b2c1a;
+    cursor: not-allowed;
+    color: #ffe8d6;
+}
+
+.row-label {
+    width: 25px;
+    text-align: center;
+    margin-right: 5px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #f4a261;
+    font-family: 'Lobster', cursive;
+}
+
+.legend {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0;
+    flex-wrap: wrap;
+    font-family: 'Merriweather', serif;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+
+.legend-color {
+    width: 20px;
+    height: 20px;
+    margin-right: 5px;
+    border-radius: 3px;
+    border: 1px solid #f4a261;
+}
+
+.legend-color.available { background-color: #a26c4a; }
+.legend-color.selected { background-color: #e76f51; }
+.legend-color.reserved { background-color: #6b2c1a; }
+
+.seat {
+    width: 30px;
+    height: 30px;
+    margin: 5px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #a0a0a0;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.seat.available {
+    background-color: #a0a0a0;
+}
+
+.seat.available:hover {
+    background-color: #808080;
+}
+
+.seat.selected {
+    background-color: #2196F3;
+}
+
+.seat.reserved {
+    background-color: #f44336;
+    cursor: not-allowed;
+}
+
+.legend {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    gap: 15px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.legend-color {
+    width: 20px;
+    height: 20px;
+    border-radius: 3px;
+}
+.carousel-item img {
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: contain;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(61, 40, 30, 0.7);
+}
+
+.reservation-section {
+    background-color: rgba(61, 40, 30, 0.8);
+    padding: 30px;
+    border-radius: 15px;
+    margin-top: 50px;
+    box-shadow: 0 5px 15px rgba(231, 111, 81, 0.3);
+}
+
+.screen {
+    width: 80%;
+    height: 30px;
+    background-color: #e76f51;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px 5px 0 0;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(244, 162, 97, 0.7);
+    color: #fff8f0;
+    font-weight: bold;
+    font-family: 'Lobster', cursive;
+}
+
+#selectedSeats {
+    background-color: #3e2f2f;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+    color: #f4a261;
+}
+
+.section-title {
+    border-bottom: 2px solid #f4a261;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+    color: #f4a261;
+    font-family: 'Lobster', cursive;
+}
+
+.form-container {
+    background-color: rgba(61, 40, 30, 0.7);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(231, 111, 81, 0.3);
+}
+

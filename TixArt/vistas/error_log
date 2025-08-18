@@ -1,0 +1,82 @@
+[11-Aug-2025 18:01:35 UTC] PHP Warning:  require_once(../config/db.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 3
+[11-Aug-2025 18:01:35 UTC] PHP Fatal error:  require_once(): Failed opening required '../config/db.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 3
+[11-Aug-2025 18:03:18 UTC] PHP Warning:  require_once(../config/db.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 3
+[11-Aug-2025 18:03:18 UTC] PHP Fatal error:  require_once(): Failed opening required '../config/db.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 3
+[11-Aug-2025 18:03:19 UTC] PHP Warning:  require_once(../config/db.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 3
+[11-Aug-2025 18:03:19 UTC] PHP Fatal error:  require_once(): Failed opening required '../config/db.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 3
+[11-Aug-2025 18:05:09 UTC] PHP Warning:  require_once(../config/db.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 3
+[11-Aug-2025 18:05:09 UTC] PHP Fatal error:  require_once(): Failed opening required '../config/db.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 3
+[11-Aug-2025 18:13:21 UTC] PHP Warning:  require_once(../config/db.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 3
+[11-Aug-2025 18:13:21 UTC] PHP Fatal error:  require_once(): Failed opening required '../config/db.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 3
+[11-Aug-2025 18:13:24 UTC] PHP Warning:  require_once(../config/db.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 3
+[11-Aug-2025 18:13:24 UTC] PHP Fatal error:  require_once(): Failed opening required '../config/db.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 3
+[11-Aug-2025 18:16:33 UTC] PHP Warning:  require_once(../config/db.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 3
+[11-Aug-2025 18:16:33 UTC] PHP Fatal error:  require_once(): Failed opening required '../config/db.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 3
+[11-Aug-2025 18:16:37 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 90
+[11-Aug-2025 18:16:37 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 90
+[11-Aug-2025 18:16:37 UTC] PHP Warning:  include(): Failed opening 'header.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 90
+[11-Aug-2025 18:16:52 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 90
+[11-Aug-2025 18:16:52 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 90
+[11-Aug-2025 18:16:52 UTC] PHP Warning:  include(): Failed opening 'header.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 90
+[11-Aug-2025 18:17:17 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 90
+[11-Aug-2025 18:17:17 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 90
+[11-Aug-2025 18:17:17 UTC] PHP Warning:  include(): Failed opening 'header.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 90
+[11-Aug-2025 18:18:43 UTC] PHP Warning:  move_uploaded_file(../uploads/689a3403cb806_6880f4197c2f7.jpg): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 32
+[11-Aug-2025 18:18:43 UTC] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpSrUOkL' to '../uploads/689a3403cb806_6880f4197c2f7.jpg' in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 32
+[11-Aug-2025 18:18:43 UTC] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php:46
+Stack trace:
+#0 {main}
+  thrown in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 46
+[11-Aug-2025 18:18:59 UTC] PHP Notice:  Undefined variable: reservedSeats in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/eventeatro.php on line 256
+[11-Aug-2025 18:19:03 UTC] PHP Notice:  Undefined variable: reservedSeats in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/eventeatro.php on line 256
+[11-Aug-2025 18:19:56 UTC] PHP Notice:  Undefined variable: reservedSeats in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/eventeatro.php on line 256
+[11-Aug-2025 18:21:24 UTC] PHP Notice:  Undefined variable: reservedSeats in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/eventeatro.php on line 256
+[11-Aug-2025 18:27:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::get_result() in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/get_reserved_seats.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/get_reserved_seats.php on line 27
+[12-Aug-2025 15:47:17 UTC] PHP Warning:  mysqli::__construct(): (28000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/eventeatro.php on line 12
+[12-Aug-2025 16:36:01 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 90
+[12-Aug-2025 16:36:01 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 90
+[12-Aug-2025 16:36:01 UTC] PHP Warning:  include(): Failed opening 'header.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 90
+[12-Aug-2025 16:36:06 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 90
+[12-Aug-2025 16:36:06 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 90
+[12-Aug-2025 16:36:06 UTC] PHP Warning:  include(): Failed opening 'header.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 90
+[12-Aug-2025 16:36:09 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 90
+[12-Aug-2025 16:36:09 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 90
+[12-Aug-2025 16:36:09 UTC] PHP Warning:  include(): Failed opening 'header.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 90
+[12-Aug-2025 16:36:15 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 90
+[12-Aug-2025 16:36:15 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 90
+[12-Aug-2025 16:36:15 UTC] PHP Warning:  include(): Failed opening 'header.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 90
+[12-Aug-2025 16:45:42 UTC] Redirección desde registro exitosa detectada
+[12-Aug-2025 16:46:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::get_result() in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/get_reserved_seats.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/get_reserved_seats.php on line 27
+[15-Aug-2025 03:39:56 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 90
+[15-Aug-2025 03:39:56 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 90
+[15-Aug-2025 03:39:56 UTC] PHP Warning:  include(): Failed opening 'header.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 90
+[15-Aug-2025 03:39:56 UTC] PHP Notice:  Undefined index: titulo in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 136
+[15-Aug-2025 03:39:56 UTC] PHP Notice:  Undefined index: tipo in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 137
+[15-Aug-2025 03:39:56 UTC] PHP Notice:  Undefined index: activa in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 140
+[15-Aug-2025 03:39:56 UTC] PHP Notice:  Undefined index: activa in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 141
+[15-Aug-2025 03:39:56 UTC] PHP Notice:  Undefined index: titulo in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 136
+[15-Aug-2025 03:39:56 UTC] PHP Notice:  Undefined index: tipo in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 137
+[15-Aug-2025 03:39:56 UTC] PHP Notice:  Undefined index: activa in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 140
+[15-Aug-2025 03:39:56 UTC] PHP Notice:  Undefined index: activa in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_eventos.php on line 141
+[15-Aug-2025 15:28:44 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 90
+[15-Aug-2025 15:28:44 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 90
+[15-Aug-2025 15:28:44 UTC] PHP Warning:  include(): Failed opening 'header.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 90
+[15-Aug-2025 15:28:48 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 90
+[15-Aug-2025 15:28:48 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 90
+[15-Aug-2025 15:28:48 UTC] PHP Warning:  include(): Failed opening 'header.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/admin_peliculas.php on line 90
+[16-Aug-2025 02:28:54 UTC] Redirección desde registro exitosa detectada
+[18-Aug-2025 18:34:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::get_result() in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/get_reserved_seats.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/get_reserved_seats.php on line 27
+[18-Aug-2025 18:41:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::get_result() in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/get_reserved_seats.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/rafaelgj/public_html/brendatzompantzi/TixArt/vistas/get_reserved_seats.php on line 27
+[18-Aug-2025 23:17:00 UTC] Redirección desde registro exitosa detectada

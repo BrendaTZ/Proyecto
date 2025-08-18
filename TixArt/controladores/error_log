@@ -1,0 +1,27 @@
+[12-Aug-2025 16:45:42 UTC] Script registro.php accedido. Método: POST
+[12-Aug-2025 16:45:42 UTC] Datos recibidos: Usuario: Kiara Chavez, Email: kiara1@gmail.com
+[12-Aug-2025 16:45:42 UTC] Registro exitoso para usuario: Kiara Chavez (kiara1@gmail.com)
+[12-Aug-2025 16:45:42 UTC] Contenido de sesión después de registro:
+[12-Aug-2025 16:45:42 UTC] Array
+(
+    [error_login] => El código CAPTCHA ingresado no es correcto.
+    [usuario_id] => 13
+    [nombre] => Kiara Chavez
+    [usuario_rol] => usuario
+    [email] => kiara1@gmail.com
+)
+
+[18-Aug-2025 23:17:00 UTC] Script registro.php accedido. Método: POST
+[18-Aug-2025 23:17:00 UTC] Datos recibidos: Usuario: Pedro, Email: pedro@gmail.com
+[18-Aug-2025 23:17:00 UTC] Registro exitoso para usuario: Pedro (pedro@gmail.com)
+[18-Aug-2025 23:17:00 UTC] Contenido de sesión después de registro:
+[18-Aug-2025 23:17:00 UTC] Array
+(
+    [error_login] => El código CAPTCHA ingresado no es correcto.
+    [usuario_id] => 14
+    [nombre] => Pedro
+    [usuario_rol] => usuario
+    [email] => pedro@gmail.com
+    [usuario_autenticado] => 1
+)
+
